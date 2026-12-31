@@ -1,6 +1,6 @@
 # 🎤 AI Mock Interview App
 
-An AI-powered mock interview application built using **Streamlit**, **Groq API**, and **JSON**. The app simulates realistic interview experiences by asking role-specific questions, evaluating user responses, and providing constructive feedback to help users improve their interview skills.
+An AI-powered mock interview application built using **Streamlit** and the **Groq API**. The app simulates realistic interview experiences by asking role-specific questions, evaluating user responses, and providing constructive feedback to help users improve their interview skills.
 
 ---
 
@@ -12,7 +12,7 @@ An AI-powered mock interview application built using **Streamlit**, **Groq API**
 - 📋 Role-specific interview questions
 - 🧠 AI-generated feedback on every response
 - ⭐ Performance evaluation and improvement suggestions
-- 📂 JSON-based question and interview management
+- 📂 Download your interview session as JSON
 - ⚡ Fast responses powered by Groq's Llama models
 - 🎨 Clean and intuitive Streamlit interface
 
@@ -30,12 +30,11 @@ An AI-powered mock interview application built using **Streamlit**, **Groq API**
 ## 📂 Project Structure
 
 ```text
-.
+AI-Mock-Interview-App/
 ├── app.py
-├── interview_questions.json
 ├── requirements.txt
 ├── README.md
-└── .env (optional)
+└── diabetes_progression_regression.ipynb
 ```
 
 > Modify the project structure above if your repository contains additional files.
@@ -75,7 +74,7 @@ Enter Groq API Key
 Choose Interview Role
  │
  ▼
-Load Questions (JSON)
+Generate Questions
  │
  ▼
 AI Conducts Interview
@@ -113,7 +112,7 @@ Feedback & Suggestions
 - Realistic AI-generated interview questions
 - Constructive feedback for every response
 - Lightweight and responsive Streamlit interface
-- Easily extensible by updating the JSON question bank
+- Session transcript can be downloaded as JSON
 - Supports multiple interview domains
 
 ---
@@ -145,4 +144,4 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-Built with ❤️ using **Python**, **Streamlit**, **Groq API**, and **JSON**.
+Built with ❤️ using **Python**, **Streamlit** and the **Groq API**.
